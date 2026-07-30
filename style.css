@@ -1,14 +1,14 @@
 /* ============ Tokens ============ */
 :root {
-  --plum:       #1d6b48;
-  --plum-soft:  #ecfdf5;
-  --coral:      #fb7185;
+  --plum:       #6d28d9;
+  --plum-soft:  #f5f3ff;
+  --coral:      #ec4899;
   --amber:      #f59e0b;
-  --ink:        #0f2318;
-  --text-dim:   #4b7060;
-  --cream:      #f0fdf9;
+  --ink:        #1f2937;
+  --text-dim:   #6b7280;
+  --cream:      #faf7ff;
   --surface:    #ffffff;
-  --line:       rgba(29,107,72,0.1);
+  --line:       rgba(109,40,217,0.12);
   --teal:       #0ea5e9;
   --teal-pale:  rgba(14,165,233,0.1);
   --green:      #10b981;
