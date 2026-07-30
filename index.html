@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CROCart — E-Commerce Conversion Rate Optimization</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="#" class="logo">
+        <span class="logo-mark">📈</span>
+        <span class="logo-text">CROCart</span>
+      </a>
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <a href="#strategies">Strategies</a>
+        <a href="#checklist">CRO Checklist</a>
+        <a href="#tools">Tools</a>
+        <a href="#tips">Quick Wins</a>
+        <a href="#subscribe">Free CRO Kit</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">// E-Commerce CRO Playbook</p>
+        <h1>Double Your Revenue<br />Without More Traffic</h1>
+        <p class="hero-sub">The average e-commerce store converts at just 1–2%. Moving to 4% doubles your revenue from the same visitors. Here is the complete CRO playbook used by 7-figure stores.</p>
+        <div class="hero-actions">
+          <a href="#strategies" class="btn btn-primary">Explore Strategies</a>
+          <a href="#checklist" class="btn btn-ghost">CRO Checklist</a>
+        </div>
+      </div>
+
+      <!-- CRO Gauge Card -->
+      <div class="radar-card">
+        <div class="gauge-wrap" aria-hidden="true">
+          <svg class="gauge-svg" viewBox="0 0 200 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Track -->
+            <path d="M 20 110 A 90 90 0 0 1 180 110" stroke="#e2e8f0" stroke-width="14" stroke-linecap="round" fill="none"/>
+            <!-- Fill animated -->
+            <path class="gauge-fill" d="M 20 110 A 90 90 0 0 1 180 110" stroke="url(#gaugeGrad)" stroke-width="14" stroke-linecap="round" fill="none" stroke-dasharray="283" stroke-dashoffset="141"/>
+            <defs>
+              <linearGradient id="gaugeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#f59e0b"/>
+                <stop offset="100%" stop-color="#1d6b48"/>
+              </linearGradient>
+            </defs>
+            <!-- Labels -->
+            <text x="16" y="126" font-family="JetBrains Mono,monospace" font-size="9" fill="#94a3b8">1%</text>
+            <text x="92" y="22" font-family="JetBrains Mono,monospace" font-size="9" fill="#94a3b8" text-anchor="middle">3%</text>
+            <text x="178" y="126" font-family="JetBrains Mono,monospace" font-size="9" fill="#94a3b8" text-anchor="end">5%+</text>
+          </svg>
+          <div class="gauge-center">
+            <span class="gauge-val" id="gaugeVal">1.8%</span>
+            <span class="gauge-lbl">Industry Avg CVR</span>
+          </div>
+        </div>
+        <div class="cvr-compare">
+          <div class="cvr-item">
+            <span class="cvr-dot bad"></span>
+            <span class="cvr-label">1% CVR</span>
+            <span class="cvr-rev">$10K / mo</span>
+          </div>
+          <div class="cvr-arrow">→</div>
+          <div class="cvr-item">
+            <span class="cvr-dot good"></span>
+            <span class="cvr-label">4% CVR</span>
+            <span class="cvr-rev cvr-rev-good">$40K / mo</span>
+          </div>
+        </div>
+        <ul class="funnel-steps">
+          <li><span class="step-dot dot-1"></span>Visitor arrives at your store</li>
+          <li><span class="step-dot dot-2"></span>Views product page — trust signals</li>
+          <li><span class="step-dot dot-3"></span>Adds to cart — friction removed</li>
+          <li><span class="step-dot dot-4"></span>Reaches checkout — simplified flow</li>
+          <li><span class="step-dot dot-5"></span>Completes purchase ✓</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- STAT STRIP -->
+  <div class="stat-strip">
+    <div class="wrap stat-row">
+      <div class="stat-item">
+        <span class="stat-n">1–2%</span>
+        <span class="stat-l">Average e-commerce CVR</span>
+      </div>
+      <div class="stat-div"></div>
+      <div class="stat-item">
+        <span class="stat-n">68%</span>
+        <span class="stat-l">Of carts abandoned at checkout</span>
+      </div>
+      <div class="stat-div"></div>
+      <div class="stat-item">
+        <span class="stat-n">4x</span>
+        <span class="stat-l">Revenue from doubling CVR</span>
+      </div>
+      <div class="stat-div"></div>
+      <div class="stat-item">
+        <span class="stat-n">$0</span>
+        <span class="stat-l">Extra ad spend needed</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- FILTER BAR -->
+  <section class="filter-bar" id="strategies">
+    <div class="wrap">
+      <p class="filter-label">// Filter by page type</p>
+      <div class="filters" role="group" aria-label="Filter strategies">
+        <button class="filter-chip is-active" data-cat="all">All Strategies</button>
+        <button class="filter-chip" data-cat="homepage">Homepage</button>
+        <button class="filter-chip" data-cat="product">Product Page</button>
+        <button class="filter-chip" data-cat="cart">Cart</button>
+        <button class="filter-chip" data-cat="checkout">Checkout</button>
+        <button class="filter-chip" data-cat="trust">Trust & Social Proof</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- STRATEGIES GRID -->
+  <section class="posts">
+    <div class="wrap">
+      <div class="posts-grid" id="postsGrid"></div>
+      <p class="empty-state" id="emptyState" style="display:none;">No strategies found for this filter.</p>
+    </div>
+  </section>
+
+  <!-- CRO CHECKLIST -->
+  <section class="checklist-sec" id="checklist">
+    <div class="wrap">
+      <p class="section-eyebrow">// Audit your store</p>
+      <h2 class="section-title">The 30-Point CRO Checklist</h2>
+      <p class="section-sub">Work through every item — each tick is free revenue hiding in your existing traffic.</p>
+      <div class="checklist-grid" id="checklistGrid"></div>
+      <div class="checklist-progress-wrap">
+        <div class="cp-label">
+          <span class="cp-text">Your CRO Score</span>
+          <span class="cp-count" id="cpCount">0 / 30</span>
+        </div>
+        <div class="cp-bar">
+          <div class="cp-fill" id="cpFill"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOOLS -->
+  <section class="platforms-sec" id="tools">
+    <div class="wrap">
+      <p class="section-eyebrow">// Must-have tools</p>
+      <h2 class="section-title">Best CRO Tools for E-Commerce 2025</h2>
+      <div class="plat-grid" id="platGrid"></div>
+    </div>
+  </section>
+
+  <!-- QUICK WINS / TIPS -->
+  <section class="tips-section" id="tips">
+    <div class="wrap">
+      <p class="section-eyebrow">// Fast results</p>
+      <h2 class="section-title">CRO Quick Wins — Implement Today</h2>
+      <div class="tips-grid" id="tipsGrid"></div>
+    </div>
+  </section>
+
+  <!-- SUBSCRIBE -->
+  <section class="subscribe" id="subscribe">
+    <div class="wrap">
+      <div class="subscribe-layout">
+        <div class="subscribe-copy">
+          <h2>Get the Free<br />CRO Audit Kit</h2>
+          <p>Used by 9,000+ e-commerce brands to find hidden conversion leaks and fix them fast.</p>
+          <ul class="subscribe-perks">
+            <li>📋 100-point CRO audit spreadsheet</li>
+            <li>🎨 50 A/B test ideas ranked by impact</li>
+            <li>📊 CVR benchmark data by niche</li>
+            <li>🔥 Heatmap analysis guide (Hotjar)</li>
+            <li>💳 Checkout optimisation checklist</li>
+            <li>⚡ Page speed fix guide (Core Web Vitals)</li>
+          </ul>
+        </div>
+        <div class="subscribe-form">
+          <div class="form-head">
+            <span class="form-title">Send Me the Free Kit</span>
+            <span class="form-sub">Instant delivery. No credit card needed.</span>
+          </div>
+          <form id="newsletterForm" novalidate>
+            <div style="margin-bottom:16px;">
+              <label for="nameInput">Your first name</label>
+              <input type="text" id="nameInput" placeholder="e.g. Jamie" autocomplete="given-name" />
+            </div>
+            <div style="margin-bottom:16px;">
+              <label for="emailInput">Email address</label>
+              <div class="form-row">
+                <input type="email" id="emailInput" placeholder="you@yourstore.com" autocomplete="email" />
+                <button type="submit" class="btn btn-primary">Send Kit</button>
+              </div>
+            </div>
+            <div>
+              <label for="platformSelect">Your store platform</label>
+              <select id="platformSelect">
+                <option value="">Select platform…</option>
+                <option>Shopify</option>
+                <option>WooCommerce</option>
+                <option>BigCommerce</option>
+                <option>Magento</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <p class="form-status" id="formStatus" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a href="#" class="logo footer-logo">
+        <span class="logo-mark">📈</span>
+        <span class="logo-text">CROCart</span>
+      </a>
+      <p class="footer-note">The definitive CRO blog for e-commerce. Practical strategies, real conversion data, and actionable checklists for every store.</p>
+      <p class="footer-copy">© 2025 CROCart. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
